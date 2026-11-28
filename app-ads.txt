@@ -2,6 +2,8 @@
 # Publisher entries for Google AdMob and Unity Ads will be added here.
 #AdMob
 google.com, pub-2114342455895865, DIRECT, f08c47fec0942fa0
+#AdMob Ca Nhan
+google.com, pub-1035913369746263, DIRECT, f08c47fec0942fa0
 #Unity Ads
 rubiconproject.com, 20014, RESELLER, 0bfd66d529a55807
 video.unrulymedia.com, 144138083, RESELLER
