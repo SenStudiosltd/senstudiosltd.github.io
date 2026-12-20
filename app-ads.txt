@@ -4,6 +4,11 @@
 google.com, pub-2114342455895865, DIRECT, f08c47fec0942fa0
 #AdMob Ca Nhan
 google.com, pub-1035913369746263, DIRECT, f08c47fec0942fa0
+
+#Liftoff
+vungle.com, 6b279f86f164113c6586d54f, DIRECT, c107d686becd2d77
+liftoff.ai, 6b279f86f164113c6586d54f, DIRECT, c107d686becd2d77
+
 #Unity Ads
 rubiconproject.com, 20014, RESELLER, 0bfd66d529a55807
 video.unrulymedia.com, 144138083, RESELLER
